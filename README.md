@@ -2,7 +2,7 @@
 
 # 살래말래 · Sell or Not
 
-[![CI](https://github.com/jihyukboin/ssafy-ai-core-project/actions/workflows/ci.yml/badge.svg)](https://github.com/jihyukboin/ssafy-ai-core-project/actions/workflows/ci.yml)
+[![CI](https://github.com/jihyukboin-ssafy/ai-core-project/actions/workflows/ci.yml/badge.svg)](https://github.com/jihyukboin-ssafy/ai-core-project/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#시작하기)
 [![Node.js](https://img.shields.io/badge/Node.js-20.19%2B-339933?logo=nodedotjs&logoColor=white)](#시작하기)
@@ -245,8 +245,8 @@ PYTHONPATH=.:backend backend/.venv/bin/python scripts/evaluate_rag.py
 
 버그 수정, 문서 개선, 기능 제안을 환영합니다. 시작 방법과 검증 절차는 [기여 안내](CONTRIBUTING.md)를 참고하세요.
 
-- [버그 제보](https://github.com/jihyukboin/ssafy-ai-core-project/issues/new?template=bug_report.yml)
-- [기능 제안](https://github.com/jihyukboin/ssafy-ai-core-project/issues/new?template=feature_request.yml)
+- [버그 제보](https://github.com/jihyukboin-ssafy/ai-core-project/issues/new?template=bug_report.yml)
+- [기능 제안](https://github.com/jihyukboin-ssafy/ai-core-project/issues/new?template=feature_request.yml)
 
 ## 라이선스와 출처
 

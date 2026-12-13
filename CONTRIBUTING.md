@@ -11,7 +11,7 @@
 3. 관련 테스트와 빌드를 확인합니다.
 4. `main`을 대상으로 Pull Request를 열고 변경 이유와 검증 결과를 적습니다.
 
-큰 기능이나 동작 변경은 먼저 [기능 제안](https://github.com/jihyukboin/ssafy-ai-core-project/issues/new?template=feature_request.yml)으로 논의해 주세요. 과도한 추상화와 불필요한 의존성은 피하고, deprecated API를 사용하지 않습니다.
+큰 기능이나 동작 변경은 먼저 [기능 제안](https://github.com/jihyukboin-ssafy/ai-core-project/issues/new?template=feature_request.yml)으로 논의해 주세요. 과도한 추상화와 불필요한 의존성은 피하고, deprecated API를 사용하지 않습니다.
 
 ## 검증
 
